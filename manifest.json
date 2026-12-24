@@ -9,15 +9,15 @@
   },
   "server": {
     "type": "python",
-    "entry_point": "server/main.py",
+    "entry_point": "weather.py",
     "mcp_config": {
-      "command": "python",
+      "command": "uv",
       "args": [
-        "${__dirname}/server/main.py"
-      ],
-      "env": {
-        "PYTHONPATH": "server/lib"
-      }
+        "run",
+        "--directory",
+        "${__dirname}",
+        "weather.py"
+      ]
     }
   },
   "license": "MIT",
